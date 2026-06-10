@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+venv/
+.venv/
+env/
+data/encoded_data.csv
+data/*.csv
+models/
+*.pkl
+
+.streamlit/
+
+.DS_Store
